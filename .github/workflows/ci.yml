@@ -13,7 +13,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Say Hello
-        run:|
+        run:
           echo "Hello, こうた！"
           echo "GitHub Actions,はじめました "
 
